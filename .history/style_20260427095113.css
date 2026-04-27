@@ -1,0 +1,11 @@
+*{
+    margin: 0px;
+    padding: 0px;   
+    box-sizing: border-box;
+}
+.jumbotron{
+    max-height: 100vh;
+    height: 100vh;
+    background-image: url(web.jpg);
+    background-repeat: no-repeat;
+}

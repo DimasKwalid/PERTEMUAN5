@@ -1,0 +1,84 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+.jumbotron {
+    height: 400px;
+    background-image: url('wal1.jpg');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-bottom: white solid 1px;
+}
+
+nav {
+    background-color: #999;
+    display: flex;
+    padding: 10px 50px;
+    justify-content: flex-end;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 14px;
+}
+
+.content {
+    display: flex;
+    min-height: 400px;
+}
+
+.biodata {
+    flex: 1; 
+    background-color: #9bc9c7;
+    padding: 40px;
+}
+
+.biodata img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    margin: 20px 0;
+    border: white solid 2px;
+}
+
+.pengalaman {
+    flex: 2; 
+    background-color: white;
+    padding: 40px;
+}
+
+table {
+    width: 45%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th {
+    background-color: #9bc9c7;
+    text-align: left;
+    padding: 10px;
+    border-left: white solid 1px;
+    border-bottom: white solid 1px;
+}
+
+td {
+    background-color: #9bc9c7;
+    padding: 10px;
+    border-left: white solid 1px ;
+    border-bottom: white solid 1px ;
+}
+
+footer {
+    background-color: grey;
+    text-align: center;
+    padding: 20px;
+    font-size: 13px;
+}
